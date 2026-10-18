@@ -33,6 +33,27 @@ Configure the dataset paths in `ddos_cross_temporal_validation.py`, then run:
 python ddos_cross_temporal_validation.py
 ```
 
+## 📊 Results
+
+### Model Accuracy Comparison
+
+| Model             | CIC-DDoS2019 | CSE-CIC-IDS2018 | CICIDS2017 |
+| ----------------- | -----------: | --------------: | ---------: |
+| Random Forest     |       99.39% |          35.34% |     63.42% |
+| XGBoost           |       99.39% |          45.02% |     62.34% |
+| LightGBM          |       99.38% |          48.02% |     61.20% |
+| Hybrid RF–XGBoost |       99.39% |          44.21% |     60.96% |
+
+### Key Findings
+
+* All models achieved approximately **99.39% accuracy** on the internal CIC-DDoS2019 test dataset.
+* LightGBM achieved the highest accuracy on CSE-CIC-IDS2018 (**48.02%**).
+* Random Forest achieved the highest accuracy on CICIDS2017 (**63.42%**).
+* Performance decreased significantly on external datasets, demonstrating the challenges of cross-dataset generalization.
+* The hybrid ensemble did not consistently outperform the individual models.
+
+**Conclusion:** High accuracy on a single dataset does not guarantee reliable DDoS detection across different network environments. Cross-dataset evaluation is essential for assessing model generalization.
+
 ## Authors
 - Afrina M
 - Mamtha K
