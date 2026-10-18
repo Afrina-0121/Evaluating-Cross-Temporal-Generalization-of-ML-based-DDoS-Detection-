@@ -1,7 +1,11 @@
 # Cross-Temporal Generalization of Machine Learning Models for DDoS Attack Detection
 
-## About
-This project evaluates how well machine learning models detect Distributed Denial-of-Service (DDoS) attacks when network traffic comes from different datasets and environments.
+## 📌 About
+
+This project investigates the cross-temporal and cross-domain generalization of machine learning models for Distributed Denial-of-Service (DDoS) attack detection. It compares Random Forest, XGBoost, LightGBM, and a hybrid RF–XGBoost ensemble trained on CIC-DDoS2019 and evaluated on CSE-CIC-IDS2018 and CICIDS2017.
+
+The project aims to understand how changes in network traffic and environments affect model performance and the reliability of DDoS detection.
+
 
 ## Datasets
 - CIC-DDoS2019
