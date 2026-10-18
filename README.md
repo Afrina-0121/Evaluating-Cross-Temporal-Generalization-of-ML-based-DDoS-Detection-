@@ -258,23 +258,9 @@ The results should be interpreted as evidence from the specified datasets and ex
 
 ## 👥 Authors
 
-**Afrina M**
-B.Tech Information Technology — Second Year
-Perunthalaivar Kamarajar Institute of Engineering and Technology (PKIET)
-Karaikal, Puducherry, India
-Email: [afrinamujib2006@gmail.com](mailto:afrinamujib2006@gmail.com)
-
-**Mamtha K**
-B.Tech Information Technology — Second Year
-Perunthalaivar Kamarajar Institute of Engineering and Technology (PKIET)
-Karaikal, Puducherry, India
-Email: [mamthaakilesh2007@gmail.com](mailto:mamthaakilesh2007@gmail.com)
-
-**Rishi Kesav A**
-B.Tech Information Technology — Second Year
-Perunthalaivar Kamarajar Institute of Engineering and Technology (PKIET)
-Karaikal, Puducherry, India
-Email: [rishiarun2007@gmail.com](mailto:rishiarun2007@gmail.com)
+**1. Afrina M**
+**2. Rishi Kesav A**
+**3. Mamtha K**
 
 ## 📄 Declarations
 
